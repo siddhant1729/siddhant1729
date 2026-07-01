@@ -1,10 +1,8 @@
 <div align="center">
 
-# Siddhant Shaurya
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:7aa2f7&height=200&section=header&text=Siddhant%20Shaurya&fontSize=48&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Competitive%20Programmer%20%C2%B7%20Open%20Source%20Contributor%20%C2%B7%20Problem%20Solver&descSize=16&descAlignY=58&descColor=a9b1d6" alt="header" />
 
-<p><em>Competitive Programmer · Open Source Contributor · Problem Solver</em></p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=460&lines=ICPC+%26+GSoC+aspirant;Building+with+C%2B%2B+and+Python;Always+learning%2C+always+shipping" alt="intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=480&lines=ICPC+%26+GSoC+aspirant;Building+with+C%2B%2B+and+Python;Always+learning%2C+always+shipping" alt="intro" />
 
 <br/>
 
@@ -14,20 +12,30 @@
 
 </div>
 
-<br/>
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
 
-## About
+## &nbsp;⚡&nbsp; About
 
 Computer Science student who learns by building. Most at home in a problem set or a codebase — competitive programming for the sharpness, open source for the craft.
 
-- **Focus** — Data Structures, Algorithms, and System Design
-- **Working toward** — ICPC Regionals and Google Summer of Code
-- **Talk to me about** — Competitive programming, DSA, C++, Python
-- **In one line** — I'll happily lose an evening to a good bug
+<table>
+<tr>
+<td>🎯</td><td><b>Focus</b></td><td>Data Structures, Algorithms &amp; System Design</td>
+</tr>
+<tr>
+<td>🏆</td><td><b>Working toward</b></td><td>ICPC Regionals and Google Summer of Code</td>
+</tr>
+<tr>
+<td>💬</td><td><b>Talk to me about</b></td><td>Competitive programming, DSA, C++, Python</td>
+</tr>
+<tr>
+<td>😄</td><td><b>In one line</b></td><td>I'll happily lose an evening to a good bug</td>
+</tr>
+</table>
 
-<br/>
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
 
-## Toolkit
+## &nbsp;🛠️&nbsp; Toolkit
 
 <div align="center">
 
@@ -40,14 +48,18 @@ Computer Science student who learns by building. Most at home in a problem set o
 
 </div>
 
-<br/>
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
 
-## GitHub in Numbers
+## &nbsp;📊&nbsp; GitHub in Numbers
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=siddhant1729&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_title=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhant1729&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=siddhant1729&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_title=true" alt="stats" />
+<img height="170" src="https://github-readme-streak-stats.demolab.com/?user=siddhant1729&theme=tokyonight&hide_border=true" alt="streak" />
+
+<br/><br/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhant1729&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="languages" />
 
 <br/><br/>
 
@@ -55,13 +67,23 @@ Computer Science student who learns by building. Most at home in a problem set o
 
 </div>
 
-<br/>
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+
+## &nbsp;🏆&nbsp; Trophies
+
+<div align="center">
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=siddhant1729&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8)
+
+</div>
+
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
 
 <div align="center">
 
 <sub>Thanks for stopping by — let's build something worth explaining well.</sub>
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=siddhant1729&label=Profile+Views&color=7AA2F7&style=flat-square" alt="views" />
 
