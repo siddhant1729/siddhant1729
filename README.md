@@ -65,6 +65,21 @@ Computer Science student who learns by building. Most at home in a problem set o
 
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
 
+## &nbsp;🔬&nbsp; Coding Insights
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siddhant1729&theme=tokyonight" alt="most commit language" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siddhant1729&theme=tokyonight" alt="stats" />
+
+<br/><br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=siddhant1729&theme=tokyonight&utcOffset=5.5" alt="productive time" />
+
+</div>
+
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider"/>
+
 <div align="center">
 
 <sub>Thanks for stopping by — let's build something worth explaining well.</sub>
